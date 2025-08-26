@@ -23,16 +23,47 @@
   font-family: "Open Sans", sans-serif;
 }
 
+body {
+  color: var(--background-default);
+}
+
 .divider {
-  width: 100%;
+  width: 90%;
   height: 1px;
-  margin: 36px 0;
+  margin: 40px;
   background-color: #d9d9d9;
 }
 
-body {
+ul li::marker {
+  color: var(--text-secondary);
+}
+
+header {
+  width: 100%;
+  padding: 48px 0;
+}
+
+header > div {
+  margin-inline: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav > span > a {
+  text-decoration: none;
+  padding-right: 20px;
+  color: var(--text-primary);
+}
+
+nav > span > a:hover {
+  color: var(--text-headline);
+  transition: 0.4s;
+}
+
+.container {
   max-width: 92%;
-  margin: 88px auto 137px;
+  margin: 100px auto 0;
 }
 
 img {
@@ -59,9 +90,10 @@ p {
   font-size: 16px;
 }
 
-.title-page {
-  padding-bottom: 40px;
+ul {
+  margin-left: 20px;
 }
+
 .title-page p {
   color: var(--text-headline);
   text-transform: uppercase;
@@ -72,10 +104,85 @@ p {
   text-align: center;
   font-style: italic;
   color: var(--text-secondary);
+  margin-top: 24px;
 }
 
 .title-list p {
   color: var(--text-headline);
   text-transform: uppercase;
   font-weight: bold;
+}
+
+.card-travel1 {
+  margin: 64px 0 48px;
+}
+
+img + .content-card1 {
+  margin-top: 20px;
+}
+
+img + .content-card2 {
+  margin-top: 20px;
+}
+
+.content-card1 p {
+  font-weight: 400;
+  color: var(--text-secondary);
+  padding-bottom: 32px;
+}
+
+.content-card2 p {
+  font-weight: 400;
+  color: var(--text-secondary);
+  padding-bottom: 32px;
+}
+
+.benefits1,
+.benefits2 {
+  margin-bottom: 48px;
+  color: var(--text-secondary);
+}
+
+.benefits1 p {
+  font-weight: 700;
+}
+
+.benefits2 p {
+  font-weight: 700;
+}
+
+.benefits3 p {
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: -30px;
+}
+
+#history {
+  color: var(--accent-blue);
+  font-weight: 700;
+}
+
+#couples {
+  color: var(--accent-purple);
+  font-weight: 700;
+}
+
+#family {
+  color: var(--accent-pink);
+  font-weight: 700;
+}
+
+#budget {
+  color: var(--accent-orange);
+  font-weight: 700;
+}
+
+footer p {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+span p {
+  color: var(--text-secondary);
+  margin: 161px 0 48px;
 }
