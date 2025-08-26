@@ -22,3 +22,60 @@
   box-sizing: border-box;
   font-family: "Open Sans", sans-serif;
 }
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+body {
+  max-width: 92%;
+  margin: 88px auto 137px;
+}
+
+img {
+  width: 100%;
+  border-radius: 28px;
+}
+
+h1 {
+  font-size: 36px;
+  color: var(--text-primary);
+}
+
+h2 {
+  font-size: 32px;
+  color: var(--text-primary);
+}
+
+h3 {
+  font-size: 28px;
+  color: var(--text-primary);
+}
+
+p {
+  font-size: 16px;
+}
+
+.title-page {
+  padding-bottom: 40px;
+}
+.title-page p {
+  color: var(--text-headline);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.description-image p {
+  text-align: center;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.title-list p {
+  color: var(--text-headline);
+  text-transform: uppercase;
+  font-weight: bold;
+}
